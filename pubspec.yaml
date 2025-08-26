@@ -1,0 +1,28 @@
+name: eventualme
+description: EventualMe (working title) is a personal forecasting tracker that helps you record predictions about future events, rate your confidence, and later measure your accuracy. By logging each forecast with details like due date, tags, and eventual outcome, you can build a track record of your foresight over time. The app splits pending, expired, and answered predictions for easy review, and supports filtering by date, tags, and answer status. Over time, it becomes a self-assessment tool to refine your judgment and improve decision-making.
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 0.0.1+1
+
+environment:
+  sdk: '>=2.19.4 <4.0.0'
+
+dependencies:
+  intl: ^0.19.0
+  flutter:
+    sdk: flutter
+
+  english_words: ^4.0.0
+  provider: ^6.0.0
+  csv: ^5.0.2
+  path_provider: ^2.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
